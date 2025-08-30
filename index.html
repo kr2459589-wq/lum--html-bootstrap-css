@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luminar</title>
+    <link
+      rel="shortcut icon"
+      href="./assets/logologo.png"
+      type="image/x-icon"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+      }
+      .box {
+        width: 300px;
+      }
+      .box1 {
+        width: 420px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      .box1 img {
+        height: 250px;
+      }
+      .box1:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+  }
+  
+    </style>
+  </head>
+  <body style="background-color: rgb(233, 236, 238)">
+    <nav class="navbar bg-light sticky-top shadow navbar-expand-lg">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <img
+            src="./assets/logo_wide.png"
+            alt="Bootstrap"
+            width="260"
+            height="70"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Courses</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Placements</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Hire From Us</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                More
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Gallery</a></li>
+                <li><a class="dropdown-item" href="#">Our Trainers</a></li>
+                <li><a class="dropdown-item" href="#">Testimonial</a></li>
+                <li><a class="dropdown-item" href="#">Become A Trainer</a></li>
+                <li><a class="dropdown-item" href="#">Career</a></li>
+                <li><a class="dropdown-item" href="#">News</a></li>
+              </ul>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <button style="background: linear-gradient(to bottom, #8354ce 0%, #9900cc 65%); color: white;"
+              class="btn p-3"
+              type="submit"
+            >
+              Enquire Now
+            </button>
+            <button style="background: linear-gradient(to bottom, #8354ce 0%, #9900cc 65%); color: white;"
+              class="btn ms-3"
+              type="submit"
+            >
+              Book A Call Back
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <section>
+      <div class="container">
+        <div class="box rounded bg-primary-subtle mt-5">
+          <h6 style="color: rgb(142, 28, 130)" class="p-1 text-center">
+            10+ Unique Online & Offline Courses
+          </h6>
+        </div>
+        <div>
+          <nav class="navbar">
+            <div class="container-fluid">
+              <h1 class="fw-bold">
+                Our
+                <span style="color: rgb(142, 28, 130)">Featured</span> Courses
+              </h1>
+              <nav class="navbar navbar-expand-lg fs-5">
+                <div class="container-fluid">
+                  <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                  >
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                      <li class="nav-item">
+                        <a
+                          style="color: rgb(142, 28, 130)"
+                          class="nav-link active"
+                          aria-current="page"
+                          href="#"
+                          >All Courses</a
+                        >
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">New One</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">Recommended</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">Most Placed</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+            </div>
+          </nav>
+        </div>
+        <div class="d-flex justify-content-between">
+          <div class="box1 rounded card shadow mt-5">
+            <img
+              src="./assets/image1.jpg"
+              alt=""
+              class="img-fluid card-img-top"
+            />
+            <h6 class="mt-4 ms-4 text-secondary">
+              <i class="fa-regular fa-file-lines"></i>7 Modules<i
+                class="fa-regular fa-clock ms-5"
+              ></i
+              >6 Months
+            </h6>
+            <h4 class="mt-3 ms-4 fw-semibold">
+              ME(A)RN Stack Web Development Expert
+            </h4>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i>
+              (4.98)
+            </h6>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-trophy" style="color: #ffd43b"></i>%100
+              Placement assistance<i
+                class="fa-solid fa-trophy"
+                style="color: #ffd43b"
+              ></i>
+            </h6>
+            <h6 class="mt-3 text-center">
+              <a
+                class="fw-bold text-secondary"
+                style="text-decoration: none"
+                href=""
+                >See More...</a
+              >
+            </h6>
+          </div>
+
+          <div class="box1 rounded card shadow mt-5">
+            <img
+              src="./assets/image2.jpeg"
+              alt=""
+              class="img-fluid card-img-top"
+            />
+            <h6 class="mt-4 ms-4 text-secondary">
+              <i class="fa-regular fa-file-lines"></i>9 Modules<i
+                class="fa-regular fa-clock ms-5"
+              ></i
+              >5 Months
+            </h6>
+            <h4 class="mt-3 ms-4 fw-semibold">
+              Robotics with AI & IOT Training
+            </h4>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i>
+              (4.98)
+            </h6>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-trophy" style="color: #ffd43b"></i>%100
+              Placement assistance<i
+                class="fa-solid fa-trophy"
+                style="color: #ffd43b"
+              ></i>
+            </h6>
+            <h6 class="mt-3 text-center">
+              <a
+                class="fw-bold text-secondary"
+                style="text-decoration: none"
+                href=""
+                >See More...</a
+              >
+            </h6>
+          </div>
+
+          <div class="box1 rounded card shadow mt-5">
+            <img
+              src="./assets/image3.jpeg"
+              alt=""
+              class="img-fluid card-img-top"
+            />
+            <h6 class="mt-4 ms-4 text-secondary">
+              <i class="fa-regular fa-file-lines"></i>11 Modules<i
+                class="fa-regular fa-clock ms-5"
+              ></i
+              >5 Months
+            </h6>
+            <h4 class="mt-3 ms-4 fw-semibold">
+              Software Testing Training (AI Powered) - Manual & Automation
+            </h4>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i>
+              (4.98)
+            </h6>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-trophy" style="color: #ffd43b"></i>%100
+              Placement assistance<i
+                class="fa-solid fa-trophy"
+                style="color: #ffd43b"
+              ></i>
+            </h6>
+            <h6 class="mt-3 text-center">
+              <a
+                class="fw-bold text-secondary"
+                style="text-decoration: none"
+                href=""
+                >See More...</a
+              >
+            </h6>
+          </div>
+        </div>
+
+        <div class="d-flex justify-content-between">
+          <div class="box1 rounded card shadow mt-5">
+            <img
+              src="./assets/image4.jpg"
+              alt=""
+              class="img-fluid card-img-top"
+            />
+            <h6 class="mt-4 ms-4 text-secondary">
+              <i class="fa-regular fa-file-lines"></i>5 Modules<i
+                class="fa-regular fa-clock ms-5"
+              ></i
+              >6.5 Months
+            </h6>
+            <h4 class="mt-3 ms-4 fw-semibold">
+              Python Django - React - Full Stack Development Expert
+            </h4>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i>
+              (4.67)
+            </h6>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-trophy" style="color: #ffd43b"></i>%100
+              Placement assistance<i
+                class="fa-solid fa-trophy"
+                style="color: #ffd43b"
+              ></i>
+            </h6>
+            <h6 class="mt-3 text-center">
+              <a
+                class="fw-bold text-secondary"
+                style="text-decoration: none"
+                href=""
+                >See More...</a
+              >
+            </h6>
+          </div>
+
+          <div class="box1 rounded card shadow mt-5">
+            <img
+              src="./assets/image5.jpeg"
+              alt=""
+              class="img-fluid card-img-top"
+            />
+            <h6 class="mt-4 ms-4 text-secondary">
+              <i class="fa-regular fa-file-lines"></i>10 Modules<i
+                class="fa-regular fa-clock ms-5"
+              ></i
+              >7 Months
+            </h6>
+            <h4 class="mt-3 ms-4 fw-semibold">
+              Pyhton Data Science - ML - AI - & Power BI
+            </h4>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i>
+              (4.95)
+            </h6>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-trophy" style="color: #ffd43b"></i>%100
+              Placement assistance<i
+                class="fa-solid fa-trophy"
+                style="color: #ffd43b"
+              ></i>
+            </h6>
+            <h6 class="mt-3 text-center">
+              <a
+                class="fw-bold text-secondary"
+                style="text-decoration: none"
+                href=""
+                >See More...</a
+              >
+            </h6>
+          </div>
+
+          <div class="box1 rounded card shadow mt-5">
+            <img
+              src="./assets/image6.jpg"
+              alt=""
+              class="img-fluid card-img-top"
+            />
+            <h6 class="mt-4 ms-4 text-secondary">
+              <i class="fa-regular fa-file-lines"></i>8 Modules<i
+                class="fa-regular fa-clock ms-5"
+              ></i
+              >4 Months
+            </h6>
+            <h4 class="mt-3 ms-4 fw-semibold">
+              Java Spring Full Stack Development
+            </h4>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i>
+              (4.76)
+            </h6>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-trophy" style="color: #ffd43b"></i>%100
+              Placement assistance<i
+                class="fa-solid fa-trophy"
+                style="color: #ffd43b"
+              ></i>
+            </h6>
+            <h6 class="mt-3 text-center">
+              <a
+                class="fw-bold text-secondary"
+                style="text-decoration: none"
+                href=""
+                >See More...</a
+              >
+            </h6>
+          </div>
+        </div>
+
+        <div class="d-flex justify-content-between">
+          <div class="box1 rounded card shadow mt-5">
+            <img
+              src="./assets/image7.jpg"
+              alt=""
+              class="img-fluid card-img-top"
+            />
+            <h6 class="mt-4 ms-4 text-secondary">
+              <i class="fa-regular fa-file-lines"></i>9 Modules<i
+                class="fa-regular fa-clock ms-5"
+              ></i
+              >5 Months
+            </h6>
+            <h4 class="mt-3 ms-4 fw-semibold">
+              Asp.net MVC with Angular - Full Stack
+            </h4>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i>
+              (4.78)
+            </h6>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-trophy" style="color: #ffd43b"></i>%100
+              Placement assistance<i
+                class="fa-solid fa-trophy"
+                style="color: #ffd43b"
+              ></i>
+            </h6>
+            <h6 class="mt-3 text-center">
+              <a
+                class="fw-bold text-secondary"
+                style="text-decoration: none"
+                href=""
+                >See More...</a
+              >
+            </h6>
+          </div>
+
+          <div class="box1 rounded card shadow mt-5">
+            <img
+              src="./assets/image8.webp"
+              alt=""
+              class="img-fluid card-img-top"
+            />
+            <h6 class="mt-4 ms-4 text-secondary">
+              <i class="fa-regular fa-file-lines"></i>4 Modules<i
+                class="fa-regular fa-clock ms-5"
+              ></i
+              >4 Months
+            </h6>
+            <h4 class="mt-3 ms-4 fw-semibold">
+              Python Data Analytics with Power BI
+            </h4>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i>
+              (4.98)
+            </h6>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-trophy" style="color: #ffd43b"></i>%100
+              Placement assistance<i
+                class="fa-solid fa-trophy"
+                style="color: #ffd43b"
+              ></i>
+            </h6>
+            <h6 class="mt-3 text-center">
+              <a
+                class="fw-bold text-secondary"
+                style="text-decoration: none"
+                href=""
+                >See More...</a
+              >
+            </h6>
+          </div>
+
+          <div class="box1 rounded card shadow mt-5">
+            <img
+              src="./assets/image9.webp"
+              alt=""
+              class="img-fluid card-img-top"
+            />
+            <h6 class="mt-4 ms-4 text-secondary">
+              <i class="fa-regular fa-file-lines"></i>4 Modules<i
+                class="fa-regular fa-clock ms-5"
+              ></i
+              >5 Months
+            </h6>
+            <h4 class="mt-3 ms-4 fw-semibold">
+              Best Flutter Training In Kochi (Cochin) & Calicut (Kozhikode)
+            </h4>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i
+              ><i class="fa-solid fa-star fa-beat" style="color: #ffd43b"></i>
+              (4.9)
+            </h6>
+            <h6 class="mt-3 ms-3">
+              <i class="fa-solid fa-trophy" style="color: #ffd43b"></i>%100
+              Placement assistance<i
+                class="fa-solid fa-trophy"
+                style="color: #ffd43b"
+              ></i>
+            </h6>
+            <h6 class="mt-3 text-center">
+              <a
+                class="fw-bold text-secondary"
+                style="text-decoration: none"
+                href=""
+                >See More...</a
+              >
+            </h6>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
